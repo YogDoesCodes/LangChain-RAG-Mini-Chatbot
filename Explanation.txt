@@ -1,0 +1,6 @@
+This is a simple RAG (Retrieval Augmented Generation) chatbot built using Python and the LangChain Library.
+The source is pdf having information about RBL Bank Loan Credit Policy.
+LangChain tools like Document Loader, Text Splitter, Embedding, Vector Store, and Retriever are used to build the chatbot.
+Along with that a simple implementation of a how a RAG chain works is also provided.
+The AI model used is llama-3.3-70b-versatile using Groq API.
+
